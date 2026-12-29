@@ -1,0 +1,189 @@
+/* My own styles (Kurumi theme). styles.css is the Bootstrap template. */
+
+/* ========== 1. Theme colors ========== */
+:root {
+  --bs-primary: #9b111e;
+  --bs-secondary: #d4af37;
+  --bs-body-bg: #0d0d0f;
+  --bs-body-color: #f3f4f6;
+  --kurumi-black: #0b0b0d;
+  --kurumi-crimson: #9b111e;
+  --kurumi-gold: #d4af37;
+}
+
+body,
+main {
+  background-color: #0d0d0f !important;
+  color: #f3f4f6 !important;
+}
+
+.navbar,
+footer {
+  background-color: #141418 !important;
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+.navbar-brand,
+.navbar-brand span,
+.nav-link {
+  color: #f3f4f6 !important;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+  color: #d4af37 !important;
+}
+
+.navbar-toggler {
+  border-color: rgba(212, 175, 55, 0.4) !important;
+  filter: invert(1);
+}
+
+.bg-light {
+  background-color: #141418 !important;
+}
+
+.card {
+  background-color: #1a1a20 !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+  color: #f3f4f6 !important;
+}
+
+.text-muted {
+  color: #a1a1aa !important;
+}
+
+.text-primary {
+  color: #dc143c !important;
+}
+
+.btn-primary {
+  background-color: #9b111e !important;
+  border-color: #9b111e !important;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover {
+  background-color: #7a0d17 !important;
+  border-color: #d4af37 !important;
+}
+
+.btn-outline-dark {
+  color: #d4af37 !important;
+  border-color: #d4af37 !important;
+}
+
+.btn-outline-dark:hover {
+  background-color: #d4af37 !important;
+  color: #0d0d0f !important;
+}
+
+.bg-gradient-primary-to-secondary {
+  background: linear-gradient(135deg, #1a0507 0%, #9b111e 60%, #d4af37 100%) !important;
+}
+
+.text-gradient {
+  background: linear-gradient(315deg, #dc143c 0%, #f5b041 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+.bg-white {
+  background-color: #141418 !important;
+}
+
+/* ========== 2. Home page ========== */
+.profile {
+  border: 2px solid #d4af37 !important;
+  box-shadow:
+    0 0 0 6px #0d0d0f,
+    0 0 0 8px #9b111e,
+    0 12px 35px rgba(155, 17, 30, 0.55) !important;
+}
+.profile {
+  margin-bottom: 5rem !important;
+}
+.profile-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+}
+#profile,
+#profile-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#profile {
+  display: block;
+  max-width: 100% !important;
+  max-height: none !important;
+  transform: none !important;
+  border-radius: inherit;
+}
+#profile-video {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+#discord-tag {
+  display: none;
+  background: #1a1a20;
+  color: #d4af37;
+  border: 1px solid #9b111e;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* ========== 3. Interests: swipe cards ========== */
+.deck {
+  width: 85%;
+  max-width: 300px;
+  height: 350px;
+  margin: 0 auto;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory; /* swipe up/down: next character */
+  border: 1px solid #4a4028;
+  border-radius: 16px;
+  scrollbar-width: none;
+}
+@media (min-width: 768px) {
+  .deck {
+    max-width: 420px;
+    height: 420px;
+  }
+}
+.character {
+  height: 100%;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory; /* swipe left/right: text and photo */
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scrollbar-width: none;
+}
+.character + .character {
+  margin-top: 6px;
+}
+.panel {
+  flex: 0 0 100%;
+  height: 100%;
+  scroll-snap-align: start;
+  background: #1c1b20;
+}
+.panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.text {
+  padding: 2rem;
+  overflow: hidden;
+}
+.credit {
+  font-size: 0.7rem;
+}
